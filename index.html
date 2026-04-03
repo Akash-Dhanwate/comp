@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akash Dhanawate — Google SWE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ CURSOR ══ -->
+  <div class="cursor" id="cursor"></div>
+  <!-- <div class="cursor-follower" id="cursorFollower"></div> -->
+
+  <!-- ══ LOADER ══ -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">AD</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-text">Loading portfolio...</div>
+    </div>
+  </div>
+
+  <!-- ══ NAV ══ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#home">
+        <div class="logo-mark">
+          <span>A</span>
+          <div class="logo-ring"></div>
+        </div>
+        <span class="logo-name">Akash <span class="logo-accent">Dhanawate</span></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#education" class="nav-link">Education</a>
+      </div>
+      <a href="#contact" class="nav-cta">
+        <span>Let's Talk</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <section id="home" class="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+    <div class="hero-glow glow-3"></div>
+
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge reveal-up">
+          <span class="live-dot"></span>
+          <span>Open to Collaboration</span>
+        </div>
+        <div class="hero-tag reveal-up delay-1">Senior Software Engineer · Google Chrome</div>
+        <h1 class="hero-headline reveal-up delay-2">
+          <span class="line">Crafting the</span>
+          <span class="line gradient-text">Speed of Web</span>
+          <span class="line">at Google</span>
+        </h1>
+        <p class="hero-desc reveal-up delay-3">
+          Building V8 engine optimizations that make JavaScript blazing fast for <strong>1 billion+ users</strong>. BITS Pilani Gold Medalist. From Dhule to Google Pune.
+        </p>
+        <div class="hero-actions reveal-up delay-4">
+          <a href="#projects" class="btn-primary">
+            <span>Explore Work</span>
+            <div class="btn-glow"></div>
+          </a>
+          <a href="#contact" class="btn-ghost">Download CV</a>
+        </div>
+
+        <div class="hero-stats reveal-up delay-5">
+          <div class="hstat">
+            <div class="hstat-num" data-count="6">0</div>
+            <div class="hstat-label">Yrs Exp</div>
+          </div>
+          <div class="hstat-divider"></div>
+          <div class="hstat">
+            <div class="hstat-num" data-count="18">0</div>
+            <div class="hstat-label">Projects</div>
+          </div>
+          <div class="hstat-divider"></div>
+          <div class="hstat">
+            <div class="hstat-num" data-suffix="k" data-count="4">0</div>
+            <div class="hstat-label">GH Stars</div>
+          </div>
+          <div class="hstat-divider"></div>
+          <div class="hstat">
+            <div class="hstat-num" data-count="3">0</div>
+            <div class="hstat-label">Patents</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right reveal-right delay-2">
+        <div class="hero-card-wrap">
+          <!-- Main avatar card -->
+          <div class="avatar-card">
+            <div class="avatar-circle">
+              <div class="avatar-initials">AD</div>
+              <svg class="avatar-ring-svg" viewBox="0 0 220 220">
+                <circle cx="110" cy="110" r="100" fill="none" stroke="url(#ringGrad)" stroke-width="1.5" stroke-dasharray="8 6" />
+                <defs>
+                  <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#4f8ef7"/>
+                    <stop offset="50%" stop-color="#34d399"/>
+                    <stop offset="100%" stop-color="#f59e0b"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="avatar-info">
+              <div class="avatar-name">Akash Dhanawate</div>
+              <div class="avatar-role">SWE · Chrome / V8 Team</div>
+              <div class="avatar-loc">📍 Pune · From Dhule, MH</div>
+            </div>
+          </div>
+
+          <!-- Floating chips -->
+          <div class="float-chip chip-google">
+            <div class="chip-icon g-icon">G</div>
+            <div>
+              <div class="chip-top-text">Currently at</div>
+              <div class="chip-main">Google</div>
+            </div>
+          </div>
+
+          <div class="float-chip chip-stars">
+            <div class="chip-icon star-icon">⭐</div>
+            <div>
+              <div class="chip-top-text">GitHub Stars</div>
+              <div class="chip-main">4,200+</div>
+            </div>
+          </div>
+
+          <div class="float-chip chip-chrome">
+            <div class="chip-icon chrome-icon">🚀</div>
+            <div>
+              <div class="chip-top-text">Impact</div>
+              <div class="chip-main">1B+ Users</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-hint">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ══ ABOUT ══ -->
+  <section id="about" class="about-section">
+    <div class="section-inner">
+      <div class="about-grid">
+        <div class="about-text-col">
+          <div class="eyebrow reveal-up">About Me</div>
+          <h2 class="section-title reveal-up delay-1">Engineer.<br>Builder.<br><em>Mentor.</em></h2>
+          <p class="about-para reveal-up delay-2">
+            I'm <strong>Akash Dhanawate</strong> — a Senior Software Engineer at Google's Pune office, working deep inside Chrome's <strong>V8 JavaScript engine</strong>. I grew up in Dhule, Maharashtra, and today I write code that runs in over a billion Chrome browsers worldwide.
+          </p>
+          <p class="about-para reveal-up delay-3">
+            I graduated as <strong>Gold Medalist in CS from BITS Pilani</strong> (2018), then spent 2 years at Microsoft Azure before joining Google in 2021. My passion sits at the intersection of compiler engineering, developer tooling, and open-source.
+          </p>
+          <p class="about-para reveal-up delay-4">
+            Beyond Google, I run the <strong>Dhule Dev Community</strong> — helping 1,200+ students from tier-2 cities break into top tech companies. Because I know what it's like to start from a small city and dream big.
+          </p>
+          <div class="about-links reveal-up delay-5">
+            <a href="#" class="alink"><span>📄</span> Resume</a>
+            <a href="#" class="alink"><span>💼</span> LinkedIn</a>
+            <a href="#" class="alink"><span>⬡</span> GitHub</a>
+          </div>
+        </div>
+
+        <div class="about-visual-col reveal-right delay-2">
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder">
+              <div class="about-monogram">AD</div>
+              <div class="about-img-badge">
+                <span>🏆</span> Google TED Award 2023
+              </div>
+            </div>
+            <div class="about-accent-card">
+              <div class="aac-icon">🎓</div>
+              <div>
+                <div class="aac-title">BITS Pilani</div>
+                <div class="aac-sub">Gold Medalist · CS 2018</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SKILLS ══ -->
+  <section id="skills" class="skills-section">
+    <div class="section-inner">
+      <div class="skills-header">
+        <div class="eyebrow reveal-up">Technical Skills</div>
+        <h2 class="section-title reveal-up delay-1">Tools of the <em>craft</em></h2>
+        <p class="section-desc reveal-up delay-2">Skills honed over 6+ years across Google, Microsoft, and open-source projects.</p>
+      </div>
+
+      <div class="skills-pills-zone reveal-up delay-2">
+        <div class="skills-category" data-cat="Languages">
+          <div class="cat-label">Languages</div>
+          <div class="pills-row">
+            <div class="skill-pill" data-level="98" style="--accent:#4f8ef7">
+              <span class="pill-icon">⚡</span>
+              <span class="pill-name">JavaScript</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">98%</span>
+            </div>
+            <div class="skill-pill" data-level="95" style="--accent:#f59e0b">
+              <span class="pill-icon">🔧</span>
+              <span class="pill-name">C++</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">95%</span>
+            </div>
+            <div class="skill-pill" data-level="88" style="--accent:#34d399">
+              <span class="pill-icon">🐹</span>
+              <span class="pill-name">Go</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">88%</span>
+            </div>
+            <div class="skill-pill" data-level="82" style="--accent:#a78bfa">
+              <span class="pill-icon">🐍</span>
+              <span class="pill-name">Python</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">82%</span>
+            </div>
+            <div class="skill-pill" data-level="78" style="--accent:#fb7185">
+              <span class="pill-icon">☕</span>
+              <span class="pill-name">Java</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">78%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-category" data-cat="Systems">
+          <div class="cat-label">Systems &amp; Infra</div>
+          <div class="pills-row">
+            <div class="skill-pill" data-level="95" style="--accent:#f59e0b">
+              <span class="pill-icon">🏎️</span>
+              <span class="pill-name">V8 Engine</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">95%</span>
+            </div>
+            <div class="skill-pill" data-level="90" style="--accent:#4f8ef7">
+              <span class="pill-icon">☁️</span>
+              <span class="pill-name">Kubernetes</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">90%</span>
+            </div>
+            <div class="skill-pill" data-level="88" style="--accent:#34d399">
+              <span class="pill-icon">📡</span>
+              <span class="pill-name">gRPC</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">88%</span>
+            </div>
+            <div class="skill-pill" data-level="85" style="--accent:#fb7185">
+              <span class="pill-icon">🔴</span>
+              <span class="pill-name">Redis</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">85%</span>
+            </div>
+            <div class="skill-pill" data-level="80" style="--accent:#a78bfa">
+              <span class="pill-icon">🌊</span>
+              <span class="pill-name">Kafka</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">80%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-category" data-cat="Speciality">
+          <div class="cat-label">Speciality</div>
+          <div class="pills-row">
+            <div class="skill-pill" data-level="92" style="--accent:#4f8ef7">
+              <span class="pill-icon">📐</span>
+              <span class="pill-name">System Design</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">92%</span>
+            </div>
+            <div class="skill-pill" data-level="88" style="--accent:#34d399">
+              <span class="pill-icon">🤖</span>
+              <span class="pill-name">ML / RL</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">88%</span>
+            </div>
+            <div class="skill-pill" data-level="95" style="--accent:#f59e0b">
+              <span class="pill-icon">⚡</span>
+              <span class="pill-name">Perf Eng</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">95%</span>
+            </div>
+            <div class="skill-pill" data-level="85" style="--accent:#a78bfa">
+              <span class="pill-icon">🛠️</span>
+              <span class="pill-name">DevTools</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">85%</span>
+            </div>
+            <div class="skill-pill" data-level="80" style="--accent:#fb7185">
+              <span class="pill-icon">🌐</span>
+              <span class="pill-name">WebAssembly</span>
+              <div class="pill-level-bar"><div class="pill-fill"></div></div>
+              <span class="pill-pct">80%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ EXPERIENCE ══ -->
+  <section id="experience" class="experience-section">
+    <div class="section-inner">
+      <div class="eyebrow reveal-up">Career</div>
+      <h2 class="section-title reveal-up delay-1">Where I've built</h2>
+
+      <div class="exp-accordion reveal-up delay-2" id="expAccordion">
+
+        <div class="exp-item active" data-index="0">
+          <div class="exp-trigger">
+            <div class="exp-logo logo-google">G</div>
+            <div class="exp-meta">
+              <div class="exp-company">Google</div>
+              <div class="exp-role">Senior Software Engineer — Chrome / V8</div>
+            </div>
+            <div class="exp-date">Aug 2021 – Present</div>
+            <div class="exp-arrow">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M6 9l6 6 6-6"/></svg>
+            </div>
+          </div>
+          <div class="exp-body">
+            <p>Leading performance optimization initiatives for V8 JavaScript engine. Designed TurboFan compiler optimizations reducing JS parse time by <strong>18%</strong> on low-end Android devices. Owned the Chromium DevTools performance profiler revamp serving <strong>50M+ developers</strong> globally.</p>
+            <div class="exp-tags">
+              <span>C++</span><span>V8 Engine</span><span>Chromium</span><span>TurboFan</span><span>Performance</span><span>DevTools</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item" data-index="1">
+          <div class="exp-trigger">
+            <div class="exp-logo logo-ms">M</div>
+            <div class="exp-meta">
+              <div class="exp-company">Microsoft</div>
+              <div class="exp-role">Software Engineer II — Azure DevOps</div>
+            </div>
+            <div class="exp-date">Jun 2019 – Jul 2021</div>
+            <div class="exp-arrow">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M6 9l6 6 6-6"/></svg>
+            </div>
+          </div>
+          <div class="exp-body">
+            <p>Built core microservices for Azure Pipelines YAML parser processing <strong>800M+ builds/month</strong>. Implemented distributed caching layer (Redis + Cosmos DB) cutting pipeline load times by <strong>40%</strong>. Led migration of legacy .NET services to containerized Go microservices on AKS, saving <strong>$2M/year</strong> in infra costs.</p>
+            <div class="exp-tags">
+              <span>Go</span><span>Azure</span><span>Kubernetes</span><span>Redis</span><span>Microservices</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item" data-index="2">
+          <div class="exp-trigger">
+            <div class="exp-logo logo-startup">Z</div>
+            <div class="exp-meta">
+              <div class="exp-company">Zectra Labs <span class="badge-yc">YC W19</span></div>
+              <div class="exp-role">Full Stack Engineer — Founding Team</div>
+            </div>
+            <div class="exp-date">Jan 2018 – May 2019</div>
+            <div class="exp-arrow">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M6 9l6 6 6-6"/></svg>
+            </div>
+          </div>
+          <div class="exp-body">
+            <p>4th employee at Y Combinator-backed fintech startup. Architected core payments engine handling <strong>₹500Cr+ in transactions</strong>. Built real-time fraud detection pipeline using Apache Kafka + ML models. Grew engineering team from 4 to 16 in 14 months.</p>
+            <div class="exp-tags">
+              <span>Node.js</span><span>React</span><span>Kafka</span><span>PostgreSQL</span><span>ML</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROJECTS ══ -->
+  <section id="projects" class="projects-section">
+    <div class="section-inner">
+      <div class="eyebrow reveal-up">Portfolio</div>
+      <h2 class="section-title reveal-up delay-1">Projects that <em>matter</em></h2>
+      <p class="section-desc reveal-up delay-2">Hover a card to expand it. Each project has a story worth reading.</p>
+
+      <div class="projects-accordion reveal-up delay-3" id="projectsAccordion">
+
+        <div class="proj-card active" data-color="#4f8ef7">
+          <div class="proj-collapsed">
+            <div class="proj-emoji">🚀</div>
+            <div class="proj-short-title">DevTools Profiler 2.0</div>
+            <div class="proj-tag-badge">Google</div>
+          </div>
+          <div class="proj-expanded">
+            <div class="proj-header">
+              <span class="proj-badge badge-google">🏢 Google Internal</span>
+              <div class="proj-links-top">
+                <a href="#" class="proj-link-btn">Case Study →</a>
+              </div>
+            </div>
+            <h3 class="proj-title">ChromeDevTools Profiler 2.0</h3>
+            <p class="proj-desc">Complete redesign of Chrome DevTools' JS Profiler. Introduced flame graph visualization, memory snapshot diffing, and real-user-monitoring integration. Shipped to <strong>50M+ Chrome users</strong> in Chrome 115. Reduced profiling overhead from 12% CPU to under 1.5%.</p>
+            <div class="proj-stats-row">
+              <span>👥 50M+ users</span>
+              <span>⭐ 1.2k stars</span>
+              <span>🏆 Google I/O Featured</span>
+            </div>
+            <div class="proj-tech-pills">
+              <span>C++</span><span>JavaScript</span><span>Chromium</span><span>WebGL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card" data-color="#34d399">
+          <div class="proj-collapsed">
+            <div class="proj-emoji">🌿</div>
+            <div class="proj-short-title">v8-perf-bench</div>
+            <div class="proj-tag-badge oss">OSS</div>
+          </div>
+          <div class="proj-expanded">
+            <div class="proj-header">
+              <span class="proj-badge badge-oss">🔓 Open Source</span>
+              <div class="proj-links-top">
+                <a href="#" class="proj-link-btn">GitHub →</a>
+              </div>
+            </div>
+            <h3 class="proj-title">v8-perf-bench</h3>
+            <p class="proj-desc">Open-source V8 benchmarking suite used by browser vendors, Node.js core team, and library authors to track real-world JS performance regressions. Now part of the official Node.js CI pipeline.</p>
+            <div class="proj-stats-row">
+              <span>⭐ 2.1k stars</span>
+              <span>🍴 340 forks</span>
+              <span>📦 Node.js CI</span>
+            </div>
+            <div class="proj-tech-pills">
+              <span>JavaScript</span><span>C++</span><span>Bash</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card" data-color="#a78bfa">
+          <div class="proj-collapsed">
+            <div class="proj-emoji">🧠</div>
+            <div class="proj-short-title">SmartJIT</div>
+            <div class="proj-tag-badge ml">ML</div>
+          </div>
+          <div class="proj-expanded">
+            <div class="proj-header">
+              <span class="proj-badge badge-ml">🤖 ML Research</span>
+              <div class="proj-links-top">
+                <a href="#" class="proj-link-btn">PLDI Paper →</a>
+              </div>
+            </div>
+            <h3 class="proj-title">SmartJIT — ML-Powered JIT Compiler</h3>
+            <p class="proj-desc">Using reinforcement learning to predict hot code paths in V8's JIT compiler, dynamically adjusting optimization tiers. Achieved <strong>11% throughput improvement</strong> on real-world workloads. Published at PLDI '23.</p>
+            <div class="proj-stats-row">
+              <span>📄 PLDI '23</span>
+              <span>📈 +11% throughput</span>
+            </div>
+            <div class="proj-tech-pills">
+              <span>Python</span><span>C++</span><span>TensorFlow</span><span>V8</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card" data-color="#f59e0b">
+          <div class="proj-collapsed">
+            <div class="proj-emoji">🌊</div>
+            <div class="proj-short-title">WasmOpt</div>
+            <div class="proj-tag-badge research">Research</div>
+          </div>
+          <div class="proj-expanded">
+            <div class="proj-header">
+              <span class="proj-badge badge-research">📚 Research</span>
+              <div class="proj-links-top">
+                <a href="#" class="proj-link-btn">GitHub →</a>
+              </div>
+            </div>
+            <h3 class="proj-title">WasmOpt — WebAssembly Optimizer</h3>
+            <p class="proj-desc">Static analysis tool for WebAssembly modules that reduces binary sizes by <strong>25–38%</strong> without changing runtime semantics. Now integrated into the Emscripten toolchain, used by Unity and Figma.</p>
+            <div class="proj-stats-row">
+              <span>⭐ 890 stars</span>
+              <span>📥 12k downloads/mo</span>
+              <span>🔗 Emscripten</span>
+            </div>
+            <div class="proj-tech-pills">
+              <span>C++</span><span>WebAssembly</span><span>LLVM</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proj-card" data-color="#fb7185">
+          <div class="proj-collapsed">
+            <div class="proj-emoji">💙</div>
+            <div class="proj-short-title">Dhule Dev Community</div>
+            <div class="proj-tag-badge community">Community</div>
+          </div>
+          <div class="proj-expanded">
+            <div class="proj-header">
+              <span class="proj-badge badge-community">🤝 Community</span>
+              <div class="proj-links-top">
+                <a href="#" class="proj-link-btn">Join →</a>
+              </div>
+            </div>
+            <h3 class="proj-title">Dhule Dev Community</h3>
+            <p class="proj-desc">Founded a 1,200-member developer community for tier-2 city students in Maharashtra. Organized 24 workshops, placed <strong>180+ students</strong> at Google, Microsoft, and Flipkart. Built a mentorship matching platform connecting 800 students with 120 mentors.</p>
+            <div class="proj-stats-row">
+              <span>👥 1,200 members</span>
+              <span>🎓 180+ placed</span>
+              <span>🏙️ Dhule, MH</span>
+            </div>
+            <div class="proj-tech-pills">
+              <span>React</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ EDUCATION ══ -->
+  <section id="education" class="education-section">
+    <div class="section-inner">
+      <div class="eyebrow reveal-up">Education</div>
+      <h2 class="section-title reveal-up delay-1">Academic <em>foundation</em></h2>
+
+      <div class="edu-cards-row">
+        <div class="edu-card reveal-up delay-2">
+          <div class="edu-top">
+            <div class="edu-icon" style="background:linear-gradient(135deg,#4f8ef7,#1557b0)">🎓</div>
+            <div class="edu-yr">2014 – 2018</div>
+          </div>
+          <h3 class="edu-name">BITS Pilani</h3>
+          <div class="edu-degree">B.Tech — Computer Science</div>
+          <div class="edu-highlight">🥇 Gold Medalist · CGPA 9.8/10</div>
+          <p class="edu-desc">Graduated top of batch. Thesis on "Adaptive JIT Compilation for Embedded Systems." Merit scholarship recipient all 4 years. ACM-BITS chapter head.</p>
+          <div class="edu-pills"><span>Algorithms</span><span>Compilers</span><span>OS</span><span>Distributed Systems</span></div>
+        </div>
+
+        <div class="edu-card reveal-up delay-3">
+          <div class="edu-top">
+            <div class="edu-icon" style="background:linear-gradient(135deg,#34d399,#059669)">🏫</div>
+            <div class="edu-yr">2014</div>
+          </div>
+          <h3 class="edu-name">Shri Shivaji Vidyalaya, Dhule</h3>
+          <div class="edu-degree">Class XII — Science (PCM + CS)</div>
+          <div class="edu-highlight">📈 97.6% · State Rank 12</div>
+          <p class="edu-desc">Maharashtra State Board topper in CS. First student from Dhule to crack JEE Advanced top-500 in 8 years. National Science Olympiad representative.</p>
+          <div class="edu-pills"><span>Mathematics</span><span>Physics</span><span>Computer Science</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ACHIEVEMENTS ══ -->
+  <section id="achievements" class="achievements-section">
+    <div class="section-inner">
+      <div class="eyebrow reveal-up" style="text-align:center;justify-content:center">Recognition</div>
+      <h2 class="section-title reveal-up delay-1" style="text-align:center">Honors &amp; <em>Awards</em></h2>
+
+      <div class="ach-marquee-wrap">
+        <div class="ach-marquee" id="achMarquee">
+          <div class="ach-item"><span class="ach-ico">🏆</span><span>Google TED Award 2023</span></div>
+          <div class="ach-item"><span class="ach-ico">🌟</span><span>Google I/O Speaker</span></div>
+          <div class="ach-item"><span class="ach-ico">📜</span><span>3 Patents Filed</span></div>
+          <div class="ach-item"><span class="ach-ico">🥇</span><span>BITS Gold Medal</span></div>
+          <div class="ach-item"><span class="ach-ico">🔬</span><span>PLDI 2023 Paper</span></div>
+          <div class="ach-item"><span class="ach-ico">💡</span><span>HackerEarth National Champion</span></div>
+          <div class="ach-item"><span class="ach-ico">🤝</span><span>180+ Students Placed</span></div>
+          <div class="ach-item"><span class="ach-ico">✍️</span><span>8k Newsletter Subscribers</span></div>
+          <!-- duplicated for infinite loop -->
+          <div class="ach-item"><span class="ach-ico">🏆</span><span>Google TED Award 2023</span></div>
+          <div class="ach-item"><span class="ach-ico">🌟</span><span>Google I/O Speaker</span></div>
+          <div class="ach-item"><span class="ach-ico">📜</span><span>3 Patents Filed</span></div>
+          <div class="ach-item"><span class="ach-ico">🥇</span><span>BITS Gold Medal</span></div>
+          <div class="ach-item"><span class="ach-ico">🔬</span><span>PLDI 2023 Paper</span></div>
+          <div class="ach-item"><span class="ach-ico">💡</span><span>HackerEarth National Champion</span></div>
+          <div class="ach-item"><span class="ach-ico">🤝</span><span>180+ Students Placed</span></div>
+          <div class="ach-item"><span class="ach-ico">✍️</span><span>8k Newsletter Subscribers</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section id="contact" class="contact-section">
+    <div class="contact-inner">
+      <div class="contact-glow"></div>
+      <div class="eyebrow reveal-up" style="justify-content:center">Let's Connect</div>
+      <h2 class="contact-title reveal-up delay-1">Ready to build<br><em>something great?</em></h2>
+      <p class="contact-desc reveal-up delay-2">Whether you're a student from Dhule, an open-source collaborator, or a fellow engineer — reach out. I respond to everyone.</p>
+      <div class="contact-buttons reveal-up delay-3">
+        <a href="mailto:akash.dhanawate@gmail.com" class="btn-primary contact-btn-primary">
+          <span>✉️ Email Me</span>
+          <div class="btn-glow"></div>
+        </a>
+        <a href="#" class="contact-link-btn">💼 LinkedIn</a>
+        <a href="#" class="contact-link-btn">⬡ GitHub</a>
+        <a href="#" class="contact-link-btn">🐦 Twitter</a>
+      </div>
+      <div class="contact-location reveal-up delay-4">📍 Pune, Maharashtra, India · Open to Remote</div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-left">
+        <div class="footer-logo">AD</div>
+        <span>Akash Dhanawate · Google SWE · Dhule → Pune → World 🌏</span>
+      </div>
+      <div class="footer-dots">
+        <div class="gdot" style="background:#4f8ef7"></div>
+        <div class="gdot" style="background:#ea4335"></div>
+        <div class="gdot" style="background:#f59e0b"></div>
+        <div class="gdot" style="background:#34d399"></div>
+      </div>
+      <div class="footer-right">Built with ♥ for the competition</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
